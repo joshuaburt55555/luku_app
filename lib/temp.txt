@@ -1,0 +1,13 @@
+Builder(builder: (
+                        BuildContext context,
+                      ) {
+                        return Column(
+                          mainAxisAlignment: MainAxisAlignment.end,
+                          children: [
+                            Container(
+                              color: Colors.red,
+                              child: const Text('Error'),
+                            ),
+                          ],
+                        );
+                      });
